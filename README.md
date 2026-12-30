@@ -14,12 +14,33 @@ Email Me 👉 ✉️ **codingsmasher29@gmail.com** For Collaboration/Project or 
 
 # 💻 Tech Stack:
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=MohitByte29&theme=blue_navy&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=MohitByte29&theme=blue_navy&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=MohitByte29&theme=blue_navy&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+# 📊 GitHub Stats
+
 <div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+
+  <!-- GitHub Stats -->
+  <img src="https://github-readme-stats.shion.dev/api?username=MohitByte29&theme=blue_navy&hide_border=false&include_all_commits=true&count_private=false" height="180" />
+
+  <!-- GitHub Streak -->
+  <img src="https://streak-stats.demolab.com/?user=MohitByte29&theme=blue_navy&hide_border=false" height="180" />
+
+  <br/>
+
+  <!-- Most Used Languages -->
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohitByte29&layout=compact&theme=blue_navy&hide_border=false" height="180" />
+
+</div>
+
+## 🥧 GitHub Language Overview
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohitByte29&layout=pie&theme=blue_navy&hide_border=false" alt="Language Distribution" />
+</div>
+
+## 📈 GitHub Contribution Graph
+
+<div align="center">
+  <img src="https://ghchart.rshah.org/409ba5/MohitByte29" alt="GitHub Contribution Graph" width="100%" />
 </div>
 
 ## 🏆 GitHub Trophies
