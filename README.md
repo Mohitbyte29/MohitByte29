@@ -34,7 +34,11 @@ Email Me 👉 ✉️ **codingsmasher29@gmail.com** For Collaboration/Project or 
 ## 🥧 GitHub Language Overview
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohitByte29&layout=pie&theme=blue_navy&hide_border=false" alt="Language Distribution" />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=MohitByte29&layout=pie&theme=blue_navy&hide_border=true"
+    alt="GitHub Language Distribution"
+    width="400"
+  />
 </div>
 
 ## 📈 GitHub Contribution Activity
