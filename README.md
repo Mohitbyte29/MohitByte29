@@ -37,10 +37,14 @@ Email Me 👉 ✉️ **codingsmasher29@gmail.com** For Collaboration/Project or 
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohitByte29&layout=pie&theme=blue_navy&hide_border=false" alt="Language Distribution" />
 </div>
 
-## 📈 GitHub Contribution Graph
+## 📈 GitHub Contribution Activity
 
 <div align="center">
-  <img src="https://ghchart.rshah.org/409ba5/MohitByte29" alt="GitHub Contribution Graph" width="100%" />
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=MohitByte29&bg_color=1a1b27&color=70a5fd&line=70a5fd&point=ffffff&area=true&hide_border=true&custom_title=Mohit%20Upadhyay's%20Contribution%20Graph"
+    width="100%"
+    alt="Mohit's GitHub Contribution Graph"
+  />
 </div>
 
 ## 🏆 GitHub Trophies
