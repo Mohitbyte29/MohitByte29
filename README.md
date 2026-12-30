@@ -23,7 +23,6 @@ Email Me 👉 ✉️ **codingsmasher29@gmail.com** For Collaboration/Project or 
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
 </div>
 
-# 📊 GitHub Monthly Stats
 
 <div align="center">
 
@@ -50,7 +49,7 @@ Email Me 👉 ✉️ **codingsmasher29@gmail.com** For Collaboration/Project or 
   />
 </div>
 
-## 📈 GitHub Contribution Activity
+## 📈 GitHub Monthly Contribution Activity
 
 <div align="center">
   <img
