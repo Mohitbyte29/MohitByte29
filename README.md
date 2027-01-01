@@ -26,6 +26,7 @@ Email Me 👉 ✉️ **codingsmasher29@gmail.com** For Collaboration/Project or 
 
   <!-- GitHub Stats -->
   <img src="https://github-readme-stats.shion.dev/api?username=MohitByte29&theme=blue_navy&hide_border=false&include_all_commits=true&count_private=false" height="180" />
+  <br/>
 
   <!-- GitHub Streak -->
   <img src="https://streak-stats.demolab.com/?user=MohitByte29&theme=blue_navy&hide_border=false" height="180" />
@@ -33,7 +34,7 @@ Email Me 👉 ✉️ **codingsmasher29@gmail.com** For Collaboration/Project or 
   <br/>
 
   <!-- Most Used Languages -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohitByte29&layout=compact&theme=blue_navy&hide_border=false" height="180" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohitByte29&layout=compact&theme=blue_navy&hide_border=false" height="180" />
 
 </div>
 
